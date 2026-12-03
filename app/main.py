@@ -56,6 +56,7 @@ app.include_router(ai_router)
 # CORS Configuration
 origins = [
     "http://localhost:5173",
+    "https://usdc-analytics.vercel.app",
 ]
 
 app.add_middleware(
